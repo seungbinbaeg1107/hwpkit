@@ -1,0 +1,23 @@
+# 문서 원본 및 추출 결과 — 저장소에 올리지 않는다
+*.hwp
+*.hwpx
+*.docx
+*.doc
+*.pdf
+*.txt
+!README*.txt
+!requirements.txt
+
+# 실제 치환 규칙 (문서 내용이 들어간다)
+rules.json
+cfg*.json
+*.local.json
+
+# 실행 로그
+*.log
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
